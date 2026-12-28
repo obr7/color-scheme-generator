@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Color Scheme Generator</title>
+</head>
+<body>
+    <main class="app">
+        <form class="controls" id="scheme-form">
+            <input type="color" id="color-picker" value="#f55a5a" aria-label="Seed color">
+            <select id="mode-select">
+                <option value="monochrome">Monochrome</option>
+                <option value="monochrome-dark">Monochrome-dark</option>
+                <option value="monochrome-light">Monochrome-light</option>
+                <option value="analogic">Analogic</option>
+                <option value="complement">Complement</option>
+                <option value="analogic-complement">Analogic-complement</option>
+                <option value="triad">Triad</option>
+            </select>
+            <button type="submit">Get color scheme</button>
+        </form>
+
+        <section class="colors" id="colors"></section>
+        <section class="hex-codes" id="hex-codes"></section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
