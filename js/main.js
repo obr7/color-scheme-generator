@@ -13,6 +13,9 @@ document.addEventListener("click", e => {
     const hex = e.target.dataset.hex
     if (!hex) return
     navigator.clipboard.writeText(hex)
+    const copiedHexCodeEl = document.querySelector(`div.hex-code[data-hex='${hex}']`)
+    copiedHexCodeEl.innerHTML = "Copied!"
+    setTimeout( ()=> copiedHexCodeEl.innerHTML = hex, 1000)
 })
 
 function updateColorScheme(){
